@@ -1,0 +1,8 @@
+{
+    "name": "guvi/project",
+    "description": "Guvi Internship Project",
+    "require": {
+        "mongodb/mongodb": "*",
+        "predis/predis": "*"
+    }
+}
